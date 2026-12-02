@@ -1,0 +1,95 @@
+{
+  "version": "0.5",
+  "reviewedOn": "30/11/2026",
+  "status": "Versão de revisão",
+  "contactStatus": "O canal oficial do Physique para pedidos de privacidade ainda não foi disponibilizado nesta versão. Esta tela é informativa e não envia pedidos.",
+  "documents": {
+    "termos": {
+      "title": "Termos de Uso",
+      "summary": "Como funciona o Physique e quais cuidados cabem ao aluno, ao personal e à plataforma.",
+      "sections": [
+        { "title": "1. Serviço e contas", "paragraphs": [
+          "O Physique conecta o aluno e o personal para organizar treinos. O personal pode cadastrar e vincular alunos, preparar e publicar treinos e consultar registros da carteira autorizada. O aluno pode consultar o plano, registrar séries e acompanhar seu histórico no aplicativo. Para solicitar acompanhamento, o aluno pode usar o código de apresentação fornecido pelo personal, conferir os dados e autorizar a criação do vínculo após aprovação. Essa solicitação compartilha nome, atendimento desejado e WhatsApp opcional com o profissional escolhido. Após aprovação, ele poderá consultar a ficha e o histórico autorizados pelo vínculo. Pedido pendente pode ser cancelado; o cancelamento não desfaz um vínculo já aprovado. Envio sem confirmação fica protegido no aparelho para recuperar a mesma tentativa.",
+          "Use a conta atribuída a você, mantenha os dados corretos e proteja a senha. O personal deve cadastrar apenas alunos cujo vínculo esteja autorizado e entregar a senha inicial diretamente ao aluno por um meio seguro. Se suspeitar de acesso indevido, interrompa o uso da credencial e procure o responsável pela conta."
+        ] },
+        { "title": "2. Uso responsável", "paragraphs": [
+          "O personal é responsável pela avaliação e pelas orientações profissionais que publica. O Physique é uma ferramenta de organização e registro. As informações de treino não substituem avaliação, diagnóstico ou atendimento de saúde. Informe ao profissional as restrições relevantes para o treino.",
+          "Use apenas os dados necessários para a atividade autorizada. Preserve a confidencialidade da ficha do aluno e respeite os direitos de terceiros. São proibidos o acesso a contas ou carteiras alheias sem autorização, a divulgação indevida de dados, a inserção de conteúdo ilícito e a interferência na segurança do serviço."
+        ] },
+        { "title": "3. Treinos, conexão e recursos externos", "paragraphs": [
+          "Uma sessão salva no celular pode aguardar confirmação do servidor. Se houver dúvida sobre o envio, consulte o estado indicado no aplicativo e o histórico antes de registrar a sessão de novo.",
+          "Os vídeos do YouTube são opcionais e têm regras próprias. Você pode seguir as instruções do treino sem abrir esses vídeos. Recursos identificados como prévia podem usar exemplos ou manter alterações apenas na interface."
+        ] },
+        { "title": "4. Ofertas, encerramento e alterações", "paragraphs": [
+          "Esta versão não processa cobranças. Caso haja uma oferta comercial, ela deve informar preço, periodicidade, renovação e cancelamento antes da contratação, preservados os direitos previstos em lei.",
+          "Sair da conta encerra o acesso no cliente. Encerrar a conta, remover um vínculo e solicitar a eliminação de dados são ações diferentes. Consulte Direitos e solicitações para entender as opções e a situação do atendimento.",
+          "Estes documentos estão em revisão e ainda não têm data de vigência. A publicação de uma nova versão deve identificar sua vigência e comunicar mudanças relevantes. As regras brasileiras aplicáveis e os direitos legais do usuário permanecem preservados."
+        ] }
+      ]
+    },
+    "privacidade": {
+      "title": "Aviso de Privacidade",
+      "summary": "Saiba quais informações são usadas, para quais finalidades, quem pode acessá-las e quais escolhas você tem.",
+      "sections": [
+        { "title": "1. Responsáveis pelo tratamento", "paragraphs": [
+          "O personal decide sobre a avaliação profissional, as informações necessárias para a prescrição e o acompanhamento de seus alunos. O papel da plataforma, do profissional e dos fornecedores precisa ser formalizado para cada finalidade. A identidade oficial do responsável pela plataforma e o contato de privacidade estão pendentes de publicação."
+        ] },
+        { "title": "2. Dados usados e finalidades", "items": [
+          "Conta e vínculo. O nome e o e-mail identificam a conta. A credencial autentica o acesso. A identificação da conta e o vínculo definem quais fichas o personal pode acessar.",
+          "Perfil de treino. Idade, peso corporal, objetivo e, na anamnese, experiência, frequência pretendida, duração e local de treino ajudam o personal a organizar o acompanhamento. O local informado na ficha é um campo de planejamento.",
+          "Anamnese. Restrições, lesões e observações podem revelar informações de saúde. São dados sensíveis quando se referem à saúde. Preencha apenas o que for pertinente à segurança do treino. Evite laudos, exames, fotos de documentos e informações de terceiros em campos livres.",
+          "Prescrição e execução. Exercícios, orientações, séries, carga, repetições, avaliação opcional do esforço, data, horário e fuso permitem entregar o treino, registrar o que foi realizado e gerar histórico e indicadores. Versões publicadas permitem identificar a prescrição executada. O histórico oferece uma estimativa opcional de força calculada no dispositivo a partir de séries compatíveis; ela não é um teste de força ou uma prescrição. A simulação de carga do personal usa parâmetros temporários na interface. Só a carga que ele aplicar, salvar e publicar integra a prescrição.",
+          "Atividade e metas. O painel usa os registros de treino e de desafios, XP e, quando disponíveis, os registros recentes de caminhada para apresentar progresso. O painel desta versão consulta a duração de caminhadas já registradas. Ele não inicia rastreamento por GPS.",
+          "Controle financeiro manual. O personal pode registrar o nome do aluno, descrição do atendimento, valores, vencimentos, recebimentos e cancelamentos de saldo. Esses dados servem à conciliação e aos indicadores do próprio profissional. O encerramento do acompanhamento é registrado com data e horário e interrompe o acesso à ficha; os lançamentos próprios permanecem no controle financeiro. Evite incluir saúde na descrição. Esta versão não coleta cartão ou conta bancária nem processa cobranças.",
+          "Segurança e funcionamento. Identificadores de sessão, horário, dados de conexão usados para limitar tentativas e identificadores de operação ajudam a proteger o acesso e a evitar registros duplicados."
+        ] },
+        { "title": "3. Bases legais e dados sensíveis", "paragraphs": [
+          "A LGPD exige uma base legal para cada finalidade. Para dados comuns, a execução de contrato ou procedimentos preliminares solicitados pelo titular e o cumprimento de obrigação legal são hipóteses possíveis quando seus requisitos se aplicam. Dados de saúde exigem uma hipótese própria do art. 11. A base de cada operação e de cada responsável será identificada na versão de publicação.",
+          "Consultar este aviso ou aceitar os Termos de Uso não dá uma autorização geral para tratar dados. Se uma finalidade depender de consentimento, ele deve ser específico, separado das demais finalidades e revogável."
+        ] },
+        { "title": "4. Acesso, compartilhamento e vídeo", "paragraphs": [
+          "O aluno consulta os próprios treinos e resultados. O personal consulta dados da carteira enquanto o vínculo autorizar esse acesso. Outros compartilhamentos devem ter finalidade e fundamento identificáveis. Os fornecedores de hospedagem, suporte e backup, seus locais de tratamento e as regras de eventual transferência internacional ainda precisam ser confirmados para produção.",
+          "O vídeo do YouTube só é carregado quando você escolhe abri-lo. O provedor pode receber dados de conexão e do dispositivo e utilizar tecnologias próprias. O botão para abrir diretamente no YouTube leva a um serviço externo, com regras independentes. Você pode continuar o treino sem abrir o vídeo."
+        ] },
+        { "title": "5. Cookies, armazenamento e segurança", "paragraphs": [
+          "No portal, o cookie de sessão mantém o acesso autenticado. As ações que alteram informações recebem proteção adicional contra requisições feitas por outra página. No aplicativo, a credencial e o treino em andamento ou aguardando confirmação usam o armazenamento protegido do aparelho.",
+          "O treino salvo pode permanecer no aparelho depois de sair da conta para que apenas a mesma conta possa retomá-lo. Sair da conta não apaga o histórico no servidor. Na versão revisada do portal não identificamos um recurso próprio de publicidade ou medição de audiência."
+        ] },
+        { "title": "6. Retenção e descarte", "paragraphs": [
+          "A retenção deve considerar a finalidade do dado, o estado da conta e do vínculo, as obrigações aplicáveis e a necessidade de preservar registros autorizados. Os prazos por categoria, inclusive para anamnese, histórico, registros técnicos e cópias de segurança, ainda estão em definição. Encerrar um vínculo interrompe o acesso do personal por aquele vínculo, sem apagar automaticamente o histórico do aluno."
+        ] },
+        { "title": "7. Menores de idade e seus direitos", "paragraphs": [
+          "A versão de revisão não oferece um fluxo específico de verificação de idade ou de representação por responsável legal. O atendimento a crianças e adolescentes exige avaliação do melhor interesse e das regras aplicáveis à faixa etária.",
+          "Consulte Direitos e solicitações para conhecer as opções de acesso, correção, compartilhamento, portabilidade, revogação, eliminação e revisão. A disponibilidade do canal de atendimento é informada nessa tela."
+        ] }
+      ]
+    },
+    "direitos": {
+      "title": "Direitos e solicitações",
+      "summary": "Entenda o que você pode solicitar sobre seus dados e como funciona o atendimento.",
+      "sections": [
+        { "title": "Acesso, confirmação e correção", "paragraphs": [
+          "Você pode pedir confirmação do tratamento, acesso aos seus dados e correção de informações incompletas, inexatas ou desatualizadas. Para confirmação e acesso, a LGPD prevê resposta simplificada imediata ou declaração completa em até 15 dias, conforme o formato e as regras aplicáveis."
+        ] },
+        { "title": "Compartilhamento, portabilidade e eliminação", "paragraphs": [
+          "Você pode solicitar informação sobre entidades com as quais houve compartilhamento e pedir a portabilidade, observada a regulamentação aplicável e os segredos comercial e industrial.",
+          "É possível pedir anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade. Quando a base for consentimento, você pode pedir sua revogação e solicitar a eliminação, observadas as hipóteses legais de conservação. Você também pode pedir informações sobre a possibilidade de negar o consentimento e as consequências da negativa."
+        ] },
+        { "title": "Oposição, revisão e encerramento", "paragraphs": [
+          "Você pode se opor a tratamento sem consentimento em caso de descumprimento da LGPD. Se uma decisão que afete seus interesses tiver sido tomada unicamente por processamento automatizado de dados pessoais, você pode solicitar revisão e informações sobre os critérios aplicáveis.",
+          "Solicitar encerramento da conta é diferente de sair do app. A análise de eliminação deve informar eventual conservação necessária e seu fundamento. Esta versão ainda não recebe nem processa a exclusão de uma conta pela interface."
+        ] },
+        { "title": "Preparar um pedido", "paragraphs": [
+          "Identifique a conta e descreva o pedido com o mínimo de informação necessário. O titular ou seu representante legal pode solicitar atendimento. Use um canal oficial e aguarde a orientação de confirmação de identidade antes de enviar documentos. Evite enviar senhas, exames ou laudos no primeiro contato.",
+          "Se um pedido ao controlador não for atendido, você pode apresentar uma petição de titular à ANPD. A ANPD também orienta como denunciar possíveis infrações."
+        ] }
+      ]
+    }
+  },
+  "references": {
+    "law": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+    "anpd": "https://www.gov.br/anpd/pt-br/canais_atendimento/cidadao-titular-de-dados/denuncia-peticao-de-titular-referente-lgpd",
+    "youtube": "https://policies.google.com/privacy?hl=pt-BR"
+  },
+  "videoNotice": "Ao abrir, o YouTube recebe dados de conexão e pode usar tecnologias próprias. Você pode continuar sem carregar o vídeo."
+}

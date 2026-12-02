@@ -1,0 +1,12 @@
+{
+  "name": "physique",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "web:build": "npm run build -w @physique/web"
+  }
+}

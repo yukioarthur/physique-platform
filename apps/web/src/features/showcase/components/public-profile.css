@@ -1,0 +1,132 @@
+.showcase-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+  gap: clamp(16px, 2vw, 28px);
+  align-items: start;
+}
+.showcase-layout > * { min-width: 0; }
+.showcase-page .showcase-form { gap: 0; }
+.showcase-tabbar { background: var(--input); border-radius: 7px; padding: 4px; }
+.showcase-tabbar button[aria-pressed="true"] { background: var(--action-surface); color: var(--action-on); }
+.showcase-page .editor-subsection { padding-block: 26px; border-top: 1px solid var(--divider); scroll-margin-top: 82px; gap: 16px; }
+.showcase-page .editor-subsection:first-of-type { padding-top: 20px; border-top: 0; }
+.showcase-page .editor-subsection:last-child { padding-bottom: 0; }
+.showcase-cover-edit { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 12px; }
+.showcase-cover-edit img, .phone-cover { width: 100%; aspect-ratio: 3 / 1; object-fit: cover; border-radius: 10px; }
+.showcase-cover-edit img { max-height: 220px; }
+.upload-label { position: relative; cursor: pointer; overflow: hidden; }
+.upload-label input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.upload-label:focus-within, .profile-color-picker:focus-within { outline: 2px solid var(--text); outline-offset: 3px; }
+.profile-photo { width: 43px; height: 43px; border-radius: 50%; object-fit: cover; }
+.profile-editor-block { border-radius: 12px; padding: 14px; background: var(--inset); }
+.profile-field-copy { gap: 6px; }
+.showcase-page .profile-icon-action, .showcase-page .profile-color-picker { min-width: 42px; min-height: 42px; }
+.showcase-accents { gap: 7px; }
+.showcase-accents .swatch {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+}
+.showcase-accents .swatch::after { content: ""; width: 25px; aspect-ratio: 1; border-radius: 50%; background: var(--swatch); }
+.showcase-accents .swatch[aria-pressed="true"] { border-color: var(--text); }
+.profile-color-picker { position: relative; overflow: hidden; cursor: pointer; }
+.profile-color-picker input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+
+.showcase-page [data-tone="strength"] { --specialty-text: #FF6256; --specialty-bg: #3B191A; }
+.showcase-page [data-tone="blue"] { --specialty-text: #A9BAFF; --specialty-bg: #202A4E; }
+.showcase-page [data-tone="ice"] { --specialty-text: #A4D8FC; --specialty-bg: #1C303E; }
+.showcase-page [data-tone="copper"] { --specialty-text: #FFB17E; --specialty-bg: #42271C; }
+[data-portal-theme="light"] .showcase-page [data-tone="strength"] { --specialty-text: #9B1D21; --specialty-bg: #FCE7E4; }
+[data-portal-theme="light"] .showcase-page [data-tone="blue"] { --specialty-text: #2944A7; --specialty-bg: #E5EBFF; }
+[data-portal-theme="light"] .showcase-page [data-tone="ice"] { --specialty-text: #165675; --specialty-bg: #E2F2FF; }
+[data-portal-theme="light"] .showcase-page [data-tone="copper"] { --specialty-text: #8F3611; --specialty-bg: #FEEDE1; }
+.showcase-page :is(.showcase-tags, .profile-area-tags, .phone-area-list) { list-style: none; padding: 0; margin: 0; gap: 6px; }
+.profile-specialty-tag { background: var(--specialty-bg); color: var(--specialty-text); border-radius: 6px; padding: 4px 8px; font-size: .77rem; font-weight: 750; }
+.physique-portal .showcase-page .profile-choice[aria-pressed="true"] { background: var(--specialty-bg); color: var(--specialty-text); }
+.physique-portal .showcase-page .profile-choice[aria-pressed="true"]:hover:not(:disabled) {
+  background: var(--specialty-bg);
+  color: var(--specialty-text);
+  filter: brightness(1.12);
+}
+
+.profile-utility { display: grid; gap: 6px; padding: 12px 14px; background: var(--inset); border-radius: 10px; }
+.profile-utility > .row { gap: 9px; }
+.profile-utility p { margin: 0; }
+.profile-whatsapp .switch-row { gap: 8px; }
+.profile-whatsapp .switch-row input { min-height: 0; }
+.location-fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 12px; }
+.location-fields > * { min-width: 0; }
+.location-fields select { width: 100%; }
+.profile-areas { border-top: 1px solid var(--divider); padding-top: 12px; }
+.profile-area-add { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 10px; }
+.profile-area-tags .btn { min-height: 36px; }
+.profile-districts summary { cursor: pointer; padding: 8px 0; }
+.profile-districts > .row { max-height: 190px; overflow: auto; align-content: flex-start; padding: 4px; }
+.showcase-page .service-grid { gap: 7px; }
+.showcase-page :is(.service-grid, .profile-areas, .profile-editor-block) .btn { max-width: 100%; text-align: left; }
+.showcase-page .service-grid .btn[aria-pressed="true"] { box-shadow: inset 0 0 0 1px var(--line-2); }
+
+.showcase-preview { scroll-margin-top: 82px; }
+.profile-preview-jump { display: none !important; }
+.showcase-phone {
+  width: min(100%, 390px);
+  aspect-ratio: 390 / 844;
+  margin-inline: auto;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  overflow: hidden;
+  border: 5px solid var(--line-2);
+  border-radius: 27px;
+  background: var(--inset);
+  box-shadow: 0 12px 26px var(--shadow);
+}
+.profile-phone-screen { min-height: 0; overflow: auto; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; padding: 10px 12px 18px; gap: 15px; overflow-wrap: anywhere; }
+.profile-phone-screen:focus-visible { outline-offset: -4px; }
+.profile-phone-screen section { border-top: 1px solid var(--divider); padding-top: 12px; }
+.phone-person { position: relative; margin-top: -33px; }
+.phone-person :is(.avatar, .profile-photo) { width: 48px; height: 48px; margin-bottom: 4px; box-shadow: 0 0 0 3px var(--inset); }
+.phone-headline { max-width: 22ch; font-size: 27px !important; }
+.phone-metrics, .phone-services { display: grid; gap: 7px; }
+.phone-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); text-align: center; }
+.phone-services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.phone-metrics > div, .phone-services > div { display: grid; gap: 5px; padding: 9px 6px; border-radius: 10px; background: var(--panel-raised); min-width: 0; }
+.phone-metrics > div { justify-items: center; }
+.phone-metrics strong { font-size: 23px; line-height: 1; }
+.phone-metrics small { font-size: 11px; line-height: 1.2; color: var(--subtle); }
+.phone-widget-icon { display: grid; place-items: center; width: 37px; height: 37px; border-radius: 9px; color: var(--profile-on-accent); background: var(--profile-accent); }
+.phone-location { padding: 9px 11px; background: var(--panel-raised); border-radius: 10px; font-size: 13px; gap: 8px; }
+.phone-location .stack { gap: 6px; }
+.phone-area-list li { padding: 3px 7px; border-radius: 5px; background: var(--inset); }
+.phone-service-featured { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 10px; background: var(--panel-raised); }
+.phone-service-featured .phone-widget-icon { flex: 0 0 42px; height: 42px; }
+.phone-service-featured strong { font-size: 15px; }
+.phone-services > div { grid-template-columns: auto minmax(0, 1fr); align-items: center; padding: 10px 8px; font-size: 13px; }
+.phone-biography { padding-left: 9px; border-inline-start: 2px solid var(--profile-accent); white-space: pre-wrap; }
+.phone-biography[data-expanded="false"] { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.phone-contact { padding: 8px; border-top: 1px solid var(--divider); gap: 5px; }
+.phone-contact > .btn { flex: 1; }
+.physique-portal .showcase-phone .btn.profile-cta { background: var(--profile-accent); color: var(--profile-on-accent); }
+.physique-portal .showcase-phone .btn.profile-cta:hover:not(:disabled) {
+  background: var(--profile-accent);
+  color: var(--profile-on-accent);
+  filter: brightness(1.10);
+}
+.sample-document { min-height: 260px; background: var(--document-paper); color: var(--document-ink); padding: var(--space-5); border-radius: 4px; }
+
+@media (min-width: 1061px) and (min-height: 1000px) {
+  .showcase-preview { position: sticky; top: 80px; }
+}
+@media (max-width: 1060px) {
+  .showcase-layout { grid-template-columns: minmax(0, 1fr); }
+  .profile-preview-jump { display: inline-flex !important; }
+}
+@media (max-width: 490px) {
+  .showcase-cover-edit, .location-fields, .profile-area-add { grid-template-columns: minmax(0, 1fr); }
+  .showcase-cover-edit .upload-label, .profile-area-add .btn { justify-self: start; }
+  .profile-phone-screen { padding-inline: 9px; }
+}

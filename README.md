@@ -1,2 +1,5 @@
-# physique-platform
-Physique — plataforma de prescrição e acompanhamento de treinos. Portal React e API Java.
+# Physique
+
+Portal de acompanhamento e prescrição de treinos, com interface React e API Java.
+
+Este repositório contém os fontes da aplicação e sua configuração de publicação. O acesso à aplicação depende de hospedagem e banco configurados separadamente.
