@@ -12,9 +12,9 @@ Este registro apresenta o estado atual; não reconstitui um histórico anterior 
 | Planejamento compartilhável | Publicado no repositório | Arthur | Conferir link e acesso da professora |
 | Evidências de desenvolvimento e testes | Pacote preparado para revisão | Arthur | Entregar pelos canais acadêmicos; não contém credenciais |
 | Arquitetura, MER e dicionário atuais | Documentação gerada para revisão | Arthur | Validar e integrar ao relatório; entrega separada |
-| Relatório técnico consolidado | A finalizar | Arthur | Incorporar documentos atuais, anexos autênticos e referências |
+| Relatório técnico consolidado | Elaborado e enviado para espaço privado | Arthur | Substituir termo recebido por cópia assinada e datada |
 | Marketing e material promocional | Previsto para 02/12/2026 | Arthur | Conclusão depende da entrega do responsável |
-| Compartilhamento com senac-cris | Pendente | Arthur | Proprietário precisa confirmar acesso no GitHub |
+| Compartilhamento com senac-cris | Convites enviados | Arthur | Aguardar aceitação da professora para código e entrega privada |
 | Ambiente de apresentação online | A fazer | Arthur | Hostinger VPS escolhida; contratação/configuração, banco persistente, HTTPS e validação |
 
 ## Critérios de conclusão
